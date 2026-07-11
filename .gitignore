@@ -1,0 +1,18 @@
+# Eclipse
+.metadata/
+.settings/
+.classpath
+.project
+target/
+bin/
+build/
+
+# Tomcat
+*.log
+
+# Sensitive config
+db.properties
+
+# OS files
+.DS_Store
+Thumbs.db
